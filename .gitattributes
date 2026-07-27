@@ -1,0 +1,12 @@
+* text=auto
+
+*.sh text eol=lf
+mvnw text eol=lf
+*.bat text eol=crlf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.docx binary
+*.pdf binary
+*.xlsx binary

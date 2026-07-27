@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-07-27T06:01:59.757Z",
+  "environment": {
+    "datasetArticles": 10000,
+    "indexedArticles": 10000,
+    "concurrency": 20,
+    "application": "http://127.0.0.1:8088",
+    "runtime": "v24.14.0"
+  },
+  "thresholds": {
+    "searchP95Ms": 1000,
+    "ordinaryApiP95Ms": 500,
+    "allowedErrors": 0
+  },
+  "cases": [
+    {
+      "name": "全文检索",
+      "requests": 600,
+      "concurrency": 20,
+      "errors": [],
+      "p50Ms": 56.99,
+      "p95Ms": 117.15,
+      "p99Ms": 609.72,
+      "maxMs": 619.45,
+      "throughputRps": 261.22,
+      "durationMs": 2296.95
+    },
+    {
+      "name": "普通API",
+      "requests": 600,
+      "concurrency": 20,
+      "errors": [],
+      "p50Ms": 38.26,
+      "p95Ms": 86.73,
+      "p99Ms": 148.38,
+      "maxMs": 174.99,
+      "throughputRps": 448.61,
+      "durationMs": 1337.47
+    }
+  ],
+  "passed": true
+}
